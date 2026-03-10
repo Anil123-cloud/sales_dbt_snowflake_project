@@ -1,0 +1,31 @@
+models:
+  - name: payments_clean
+    columns:
+      - name: payment_id
+        data_tests:
+          - unique
+          - not_null
+  
+      - name: payment_amount
+        data_tests:
+          - unique 
+          - not_null 
+
+      - name: payment_method
+        data_tests:
+          - unique
+          - not_null  
+
+      - name: payment-status
+        data_tests:
+          - unique
+          - not_null
+
+      - name: payment_timestamp_timestamp
+        data_tests:
+          - unique 
+          - not_null    
+      
+
+    
+    

@@ -1,0 +1,13 @@
+sources:
+  - name: sales_dbt_snowflake_project
+    database: sales_database
+    schema: sales_schema 
+    tables:
+      - name: customers_raw
+      - name: events_raw
+      - name: order_raw
+      - name: payments_raw
+      - name: product_raw
+      - name: transactions_raw
+
+  
